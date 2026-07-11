@@ -20,3 +20,9 @@ DATEIEN, DIE IN GITHUB SICHTBAR SEIN MÜSSEN:
 - robots.txt
 
 DIE DOMAIN WIRD ERST SPÄTER VERBUNDEN.
+
+
+AKTUALISIERTE KONTAKTDATEN
+--------------------------
+E-Mail: info@gesundheitscenter-witzenhausen.de
+Telefon: 0176 / 24800475
