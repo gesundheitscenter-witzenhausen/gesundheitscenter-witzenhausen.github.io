@@ -26,3 +26,8 @@ AKTUALISIERTE KONTAKTDATEN
 --------------------------
 E-Mail: info@gesundheitscenter-witzenhausen.de
 Telefon: 0176 / 24800475
+
+
+GESTALTUNG
+----------
+Verbindliche Hauptfarbe der Website: #46943c
