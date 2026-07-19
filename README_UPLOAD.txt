@@ -31,3 +31,24 @@ Telefon: 0176 / 24800475
 GESTALTUNG
 ----------
 Verbindliche Hauptfarbe der Website: #46943c
+
+
+VIPTAMIN-LANDINGPAGE
+--------------------
+Neue Datei: viptamin-komplett-forte.html
+Produktbild: viptamin-komplett-forte.png
+Startseite: klar gekennzeichneter Werbeteaser ergänzt
+
+VOR LIVEGANG ZWINGEND ERSETZEN/PRÜFEN:
+- Gutscheincode: "erfolg"
+- Partner-/Trackinglink; derzeit allgemeine Hersteller-Produktseite
+- Vergütungs-/Kooperationshinweis entsprechend der tatsächlichen Vereinbarung
+- Nutzungsfreigabe für das Hersteller-Produktbild
+
+
+GUTSCHEINREGEL
+--------------
+Code: erfolg
+Rabatt: 10 %
+Gültigkeit: Erstbestellung
+Eingabe: im Laufe des Bestellvorgangs

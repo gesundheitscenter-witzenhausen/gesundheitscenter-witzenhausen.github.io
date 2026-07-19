@@ -34,3 +34,22 @@ if (map[page]) {
     }
   });
 }
+
+
+document.querySelectorAll('.copy-code[data-code]').forEach((button) => {
+  button.addEventListener('click', async () => {
+    const code = button.dataset.code;
+    if (!code) return;
+
+    try {
+      await navigator.clipboard.writeText(code);
+      const original = button.textContent;
+      button.textContent = 'Kopiert';
+      setTimeout(() => {
+        button.textContent = original;
+      }, 1800);
+    } catch (error) {
+      window.prompt('Gutscheincode kopieren:', code);
+    }
+  });
+});
