@@ -1,73 +1,36 @@
-const button = document.querySelector('.menu-button');
-const nav = document.querySelector('#main-nav');
+(function () {
+  var d = document;
+  d.documentElement.classList.add('js');
 
-if (button && nav) {
-  button.addEventListener('click', () => {
-    const isOpen = nav.classList.toggle('open');
-    button.setAttribute('aria-expanded', String(isOpen));
+  // Menü auf dem Handy
+  var menu = d.querySelector('.menu'), nav = d.getElementById('nav');
+  menu.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    menu.setAttribute('aria-expanded', open);
+    menu.textContent = open ? 'Schließen' : 'Menü';
   });
 
-  nav.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      nav.classList.remove('open');
-      button.setAttribute('aria-expanded', 'false');
+  // Startseite: Fenster antippen, Kontakt erscheint
+  var panel = d.querySelector('.panel'), wins = d.querySelectorAll('.win');
+  wins.forEach(function (w) {
+    w.addEventListener('click', function (ev) {
+      if (ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+      ev.preventDefault();
+      wins.forEach(function (x) { x.classList.toggle('on', x === w); });
+      panel.replaceChildren(d.getElementById('t-' + w.dataset.id).content.cloneNode(true));
+      panel.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     });
   });
-}
 
-const page = document.body.dataset.page;
-const map = {
-  'startseite': 'index.html',
-  'praxen': 'praxen-betriebe.html',
-  'standort': 'standort.html',
-  'wohnen': 'wohnen.html',
-  'freie-flaechen': 'freie-flaechen.html',
-  'presse': 'presse.html',
-  'kontakt': 'kontakt.html'
-};
-
-if (map[page]) {
-  document.querySelectorAll('.main-nav a').forEach(link => {
-    if (link.getAttribute('href') === map[page]) {
-      link.setAttribute('aria-current', 'page');
-      link.style.color = 'var(--green-700)';
-    }
-  });
-}
-
-
-document.querySelectorAll('.copy-code[data-code]').forEach((button) => {
-  button.addEventListener('click', async () => {
-    const code = button.dataset.code;
-    if (!code) return;
-
-    try {
-      await navigator.clipboard.writeText(code);
-      const original = button.textContent;
-      button.textContent = 'Kopiert';
-      setTimeout(() => {
-        button.textContent = original;
-      }, 1800);
-    } catch (error) {
-      window.prompt('Gutscheincode kopieren:', code);
-    }
-  });
-});
-document.querySelectorAll('.copy-code[data-code]').forEach((button) => {
-  button.addEventListener('click', async () => {
-    const code = button.dataset.code;
-    if (!code) return;
-
-    try {
-      await navigator.clipboard.writeText(code);
-      const original = button.textContent;
-      button.textContent = 'Kopiert';
-
-      setTimeout(() => {
-        button.textContent = original;
-      }, 1800);
-    } catch (error) {
-      window.prompt('Gutscheincode kopieren:', code);
-    }
-  });
-});
+  // Liste nach Bereich eingrenzen
+  var flt = d.querySelector('.flt');
+  if (flt) {
+    flt.hidden = false;
+    flt.addEventListener('click', function (ev) {
+      var b = ev.target.closest('button');
+      if (!b) return;
+      flt.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      d.querySelectorAll('.grp').forEach(function (g) { g.hidden = b.dataset.f && g.dataset.g !== b.dataset.f; });
+    });
+  }
+})();
