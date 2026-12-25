@@ -39,16 +39,17 @@ header nav{display:flex;flex-wrap:wrap;gap:0 24px}header nav a{display:flex;alig
 .fu{padding-block:80px}
 .fu ul{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
 .fu li{padding:22px 0;border-top:2px solid var(--w)}.fu h3{font-size:22px;color:var(--p)}.fu li p{margin:6px 0 0;color:var(--m)}
-.te{padding-block:80px;border-top:2px solid var(--w);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:56px;align-items:end}
+.te{padding-block:80px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:56px;align-items:end}
 .tel{display:block;font-size:clamp(34px,6vw,68px);font-weight:600;letter-spacing:-.03em;line-height:1.1;color:var(--p);margin:18px 0 8px;text-decoration-thickness:3px}
+.tm{background:var(--p);color:#fff;padding:64px 0}.tm ul{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 56px}.tm h3{font-size:24px}.tm li p{margin:6px 0 0;color:var(--w)}
 footer{background:var(--w);font-size:16px}footer .c{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;align-items:center;padding-block:22px}footer p{margin:0}footer a{display:inline-flex;min-height:44px;align-items:center;margin-right:20px}
-@media(max-width:820px){.hero .c,.te,.fu ul{grid-template-columns:minmax(0,1fr)}.hero .c{gap:0}.ht{padding:32px 0 24px}.sole{width:min(74%,290px)}.fu,.te{padding-block:56px}.te{gap:28px}.ans{margin:20px 0 6px}}
+@media(max-width:820px){.hero .c,.te,.fu ul,.tm ul{grid-template-columns:minmax(0,1fr)}.hero .c{gap:0}.ht{padding:32px 0 24px}.sole{width:min(74%,290px)}.fu,.te{padding-block:56px}.te{gap:28px}.ans{margin:20px 0 6px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header><div class="c"><a class="n" href="#start"><img src="podologie-logo.svg" alt="" width="50" height="90"><b>Karin Saal-Gutzeit<span>Podologie und Fußpflege</span></b></a>
-<nav aria-label="Menü"><a href="#fuesse">Füße</a><a href="#termin">Termin</a></nav></div></header>
+<nav aria-label="Menü"><a href="#fuesse">Füße</a><a href="#team">Team</a><a href="#termin">Termin</a></nav></div></header>
 <main id="start">
 <section class="hero"><div class="c">
 <div class="ht"><h1>Wo drückt der Schuh?</h1>
@@ -70,6 +71,9 @@ footer{background:var(--w);font-size:16px}footer .c{display:flex;flex-wrap:wrap;
 <li><h3>Fußpflege bei Diabetes</h3><p>Medizinische Pflege für Füße, die besondere Aufmerksamkeit brauchen.</p></li>
 <li><h3>Nagelpilz</h3><p>Behandlung und Pflege der betroffenen Nägel.</p></li>
 <li><h3>Hühneraugen und Hornhaut</h3><p>Verdickte Haut und Hühneraugen werden abgetragen.</p></li></ul></section>
+<section class="tm" id="team"><div class="c"><h2>Das Team</h2><ul>
+<li><h3>Karin Saal-Gutzeit</h3><p>Podologie und Fußpflege</p></li>
+<li><h3>Kiara Gutzeit und Falko Buttkereit</h3><p>Podologen in Ausbildung</p></li></ul></div></section>
 <section class="te c" id="termin"><div><h2>Termin vereinbaren</h2><a class="tel" href="tel:+4955429539950">05542 9539950</a><p>Oder mobil: <a href="tel:+491631450191">0163 1450191</a></p><p>Behandelt wird nach Terminvereinbarung.</p></div>
 <div><p><strong>Am Eschenbornrasen 11<br>37213 Witzenhausen</strong></p><p>Im GesundheitsCenter, barrierefrei zugänglich und mit Parkplätzen direkt am Haus.</p><p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Am+Eschenbornrasen+11%2C+37213+Witzenhausen" target="_blank" rel="noopener">Route mit Google Maps</a></p></div></section>
 </main>
