@@ -104,3 +104,10 @@ html:not(.js) .menu{display:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.menu,.flt,nav{display:none}}
 .bild .panel:not(.auf){position:relative;margin-top:-7px}.bild+.hof{margin-top:-1px;position:relative}
+/* Geschichte */
+.ges{padding-bottom:64px}.ges ol{list-style:none;margin:26px 0 0;padding:0}
+.ges li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:36px;align-items:center;padding:14px 0}
+.ges .z{width:200px;height:150px;padding:18px}.ges li:nth-child(2) .z{background:var(--red)}.ges li:nth-child(3) .z{background:var(--sun);fill:var(--ink)}.ges li:nth-child(4) .z{background:var(--sky);fill:var(--ink)}.ges li:nth-child(5) .z{background:var(--g)}
+.ges h3{font-size:34px}.ges li p{margin:8px 0}.qu{color:var(--mut);font-size:16px}
+@media(min-width:901px){.ges li:nth-child(even){grid-template-columns:minmax(0,1fr) 200px;margin-left:120px;max-width:900px}.ges li:nth-child(even) .z{order:2}.ges li:nth-child(odd){max-width:900px}}
+@media(max-width:900px){.ges li{grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:start}.ges .z{width:104px;height:84px;padding:10px}.ges h3{font-size:27px}}
