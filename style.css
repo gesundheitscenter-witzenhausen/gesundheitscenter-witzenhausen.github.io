@@ -113,3 +113,5 @@ html:not(.js) .menu{display:none}
 @media(max-width:900px){.ges li{grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:start}.ges .z{width:104px;height:84px;padding:10px}.ges h3{font-size:27px}}
 .ges li p.zeit{font:400 24px/1.1 Plakat,sans-serif;color:var(--gd);margin:0 0 2px}
 .ln .hl{fill:var(--sun)}
+.ln .kt{fill:#fff}.ln .fe:hover .kt,.ln .fe.on .kt{fill:var(--ink)}
+.ln .kr{fill:var(--red)}.ln .fe:hover .kr,.ln .fe.on .kr{fill:var(--sun)}
