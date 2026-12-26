@@ -22,7 +22,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset
 /* Kopf */
 .top{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
 .top .w{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:20px}
-.brand{color:var(--ink);text-decoration:none;font-size:21px;line-height:1.15}.brand b{color:var(--gd)}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-size:21px;line-height:1.15}.brand b{color:var(--gd)}.brand img{flex:none}
 .top ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
 .top li a{display:flex;align-items:center;min-height:48px;padding:0 14px;color:var(--ink);text-decoration:none;font-weight:600}
 .top li a:hover{text-decoration:underline}.top [aria-current]{box-shadow:inset 0 -4px var(--g)}
@@ -71,6 +71,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset
 .time li{padding-top:20px}.time b{font-size:30px;color:var(--gd)}.time p{margin:8px 0}
 .pr{padding-block:64px}.pr ul{list-style:none;padding:0;margin:20px 0 0}.pr li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px}.pr a{font-weight:600}.pr span{color:var(--mut)}
 .of{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 40px;align-items:start;border-top:3px solid var(--deep);border-bottom:1px solid var(--line);margin-top:14px;padding:22px 0}.of p{margin:8px 0}.price b{display:block;font-size:40px;line-height:1.1;color:var(--gd)}
+/* Fotos */
+main img,video{display:block;max-width:100%;height:auto}
+.ph1{width:100%;margin-bottom:56px}.ph1.low{aspect-ratio:21/9;object-fit:cover;object-position:50% 62%;margin-bottom:44px}
+.gal{padding-bottom:72px}.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:22px}.g2 figure{margin:0}.g2 img,.g2 video{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--deep)}.g2 figcaption{padding-top:8px;color:var(--mut)}
+.an{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
 .ask{padding-left:22px}.ask li{margin:10px 0}.ask li::marker{color:var(--g)}
 .text{padding-bottom:72px}.text h2{font-size:24px;margin-top:36px}
 footer{background:#eef3ec;border-top:6px solid var(--g);font-size:17px}
@@ -78,7 +83,7 @@ footer{background:#eef3ec;border-top:6px solid var(--g);font-size:17px}
 .foot p{margin:4px 0}.fb{font-weight:700}
 .legal{grid-column:1/-1;display:flex;gap:28px}.legal a{display:flex;align-items:center;min-height:44px}
 @media(max-width:900px){
-.hero,.duo,.facts,.time{grid-template-columns:minmax(0,1fr)}
+.hero,.duo,.facts,.time,.g2,.an{grid-template-columns:minmax(0,1fr)}
 .ht{padding:32px 24px 28px}.duo{gap:44px;padding-block:52px}.facts{gap:20px}.time{gap:6px}
 .menu{display:block}.top .w{flex-wrap:wrap}
 .js nav{display:none;width:100%}.js nav.open{display:block}nav{width:100%}.top ul{flex-direction:column;padding-bottom:14px;gap:0}.top li a{padding:0 4px;border-top:1px solid var(--line)}
@@ -87,6 +92,6 @@ footer{background:#eef3ec;border-top:6px solid var(--g);font-size:17px}
 .foot,.of{grid-template-columns:minmax(0,1fr)}
 }
 html:not(.js) .menu{display:none}
-@media(max-width:480px){.brand b{display:block}.hv{padding:28px 14px 18px}.wall{margin:0 3%;padding:12px 10px 0;gap:8px}.win{height:74px;font-size:14px;border-width:2px}.win .i{width:25px;height:25px}.roof{height:44px}.door{height:78px}.panel{padding:14px 18px}.rent{padding:26px 22px}.brand{font-size:19px}}
+@media(max-width:480px){.brand b{display:block}.brand{gap:9px}.brand img{width:37px;height:40px}.top .w{gap:10px}.menu{padding:0 12px}.ph1{margin-bottom:36px}.ph1.low{aspect-ratio:3/2}.hv{padding:28px 14px 18px}.wall{margin:0 3%;padding:12px 10px 0;gap:8px}.win{height:74px;font-size:14px;border-width:2px}.win .i{width:25px;height:25px}.roof{height:44px}.door{height:78px}.panel{padding:14px 18px}.rent{padding:26px 22px}.brand{font-size:18px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.menu,.flt,nav{display:none}}
