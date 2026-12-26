@@ -115,3 +115,11 @@ html:not(.js) .menu{display:none}
 .ln .hl{fill:var(--sun)}
 .ln .kt{fill:#fff}.ln .fe:hover .kt,.ln .fe.on .kt{fill:var(--ink)}
 .ln .kr{fill:var(--red)}.ln .fe:hover .kr,.ln .fe.on .kr{fill:var(--sun)}
+/* Getränkekarte */
+.karte{list-style:none;margin:8px 0;padding:0;display:flex;flex-wrap:wrap;gap:2px 26px;font:400 25px/1.25 Plakat,sans-serif}
+.preis{display:flex;flex-wrap:wrap;gap:0 32px;align-items:baseline}.preis b{font:900 34px/1.1 Plakat,sans-serif}
+.panel.auf .karte{margin-block:6px}
+.kaf{display:grid;grid-template-columns:200px minmax(0,1fr);gap:36px;align-items:center;padding-top:72px;max-width:1200px}.kaf .z{width:200px;height:170px;padding:22px;background:var(--red)}.kaf .karte{font-size:29px;margin:14px 0 6px}
+@media(max-width:900px){.kaf{grid-template-columns:minmax(0,1fr);gap:18px}.kaf .z{width:140px;height:112px;padding:14px}}
+@media(max-width:480px){.karte{font-size:23px;gap:0 20px}.preis b{font-size:29px}}
+.panel>ul{margin-inline:auto}
