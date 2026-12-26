@@ -11,16 +11,25 @@
   });
 
   // Startseite: Fenster antippen, Kontakt erscheint
-  var panel = d.querySelector('.panel'), wins = d.querySelectorAll('.win');
-  wins.forEach(function (w) {
-    w.addEventListener('click', function (ev) {
-      if (ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
-      ev.preventDefault();
-      wins.forEach(function (x) { x.classList.toggle('on', x === w); });
-      panel.replaceChildren(d.getElementById('t-' + w.dataset.id).content.cloneNode(true));
-      panel.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  var panel = d.querySelector('.panel'), wins = d.querySelectorAll('.fe');
+  if (panel) {
+    var start = [].slice.call(panel.childNodes);
+    var show = function (id) {
+      wins.forEach(function (x) { x.classList.toggle('on', x.dataset.id === id); });
+      panel.classList.toggle('auf', !!id);
+    };
+    wins.forEach(function (w) {
+      w.addEventListener('click', function (ev) {
+        if (ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+        ev.preventDefault();
+        show(w.dataset.id);
+        var zu = d.createElement('button');
+        zu.type = 'button'; zu.className = 'zu'; zu.textContent = 'Schließen';
+        zu.addEventListener('click', function () { show(''); panel.replaceChildren.apply(panel, start); w.focus({ preventScroll: true }); });
+        panel.replaceChildren(d.getElementById('t-' + w.dataset.id).content.cloneNode(true), zu);
+      });
     });
-  });
+  }
 
   // Liste nach Bereich eingrenzen
   var flt = d.querySelector('.flt');
