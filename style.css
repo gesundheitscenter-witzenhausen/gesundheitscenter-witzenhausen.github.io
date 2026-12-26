@@ -112,3 +112,4 @@ html:not(.js) .menu{display:none}
 @media(min-width:901px){.ges li:nth-child(even){grid-template-columns:minmax(0,1fr) 200px;margin-left:120px;max-width:900px}.ges li:nth-child(even) .z{order:2}.ges li:nth-child(odd){max-width:900px}}
 @media(max-width:900px){.ges li{grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:start}.ges .z{width:104px;height:84px;padding:10px}.ges h3{font-size:27px}}
 .ges li p.zeit{font:400 24px/1.1 Plakat,sans-serif;color:var(--gd);margin:0 0 2px}
+.ln .hl{fill:var(--sun)}
